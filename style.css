@@ -430,7 +430,7 @@ main {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 60px;
+  padding: 35px;
   overflow: hidden;
   box-sizing: border-box;
   transform: translateY(-30px);
