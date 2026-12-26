@@ -2282,7 +2282,44 @@ dialog#cajaInstrucciones {
     margin-top: 8px;
 }
 .espacio-arriba {
-  margin-top: 55px;
+  margin-top: 20px;
+}
+
+
+.boton-instrucciones {
+    display: block;
+    width: 25%;
+    max-width: 220px;
+    margin: 25px auto 0;
+    padding: 8px 12px;
+    box-sizing: border-box;
+    background: transparent;
+    border: 1.5px solid #548235;
+    border-radius: 4px;
+    color: #548235;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 10px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.boton-instrucciones:hover {
+    background: #548235;
+    color: white;
+}
+
+@media (max-width: 480px) {
+
+    .boton-instrucciones {
+        width: 25%;
+        margin-top: 25px;
+        padding: 9px 12px;
+        font-size: 10px;
+    }
+
 }
 
 /* BLOQUE INSTRUCCIONES BLOQUE INSTRUCCIONES BLOQUE INSTRUCCIONES BLOQUE INSTRUCCIONES */
