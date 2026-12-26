@@ -1,0 +1,73 @@
+
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .btn-abrir {
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #0d6efd;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Estilos del cuadro de instrucciones */
+    dialog {
+      max-width: 500px;
+      width: 90%;
+      border: none;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Fondo oscuro estilo Lightbox */
+    dialog::backdrop {
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(2px);
+    }
+
+    .btn-cerrar {
+      margin-top: 16px;
+      padding: 8px 16px;
+      background: #333;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      float: right;
+    }
+  </style>
+
+<button class="boton-general" onclick="document.getElementById('cajaInstrucciones').showModal()">
+    VER
+  </button>
+
+  <dialog id="cajaInstrucciones">
+    <h2>Nuestra mesa de regalos ♡</h2>
+    <ol>
+      <li>Ingresa a Liverpool.com.mx o la app Liverpool Pocket.</li>
+      <li>Elige tu regalo favorito.</li>
+      <li>Antes de finalizar, ingresa nuestro número del evento: 60059562</li>
+      <li>Confirma tu compra y listo!</li>
+     
+    </ol>
+    <h2>Ó</h2>
+    <ol>
+      <li>Abre el link para Amazon: https://www.amazon.com.mx/wedding/guest-view/2CY631GF9TE4Z</li>
+      <li>Elige tu regalo favorito.</li>
+      <li>Confirma tu compra y listo!</li>
+    </ol>
+    <h2>¡Gracias por ser parte de nuestra historia! ♡</h2>
+    <button class="btn-cerrar" onclick="document.getElementById('cajaInstrucciones').close()">
+      Cerrar
+    </button>
+  </dialog>

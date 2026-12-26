@@ -354,4 +354,24 @@ sello.addEventListener("click", () => {
     }, 4000);
 });
 
+let posicionScroll = 0;
+
+  function abrirInstrucciones() {
+    posicionScroll = window.scrollY;
+    const modal = document.getElementById('cajaInstrucciones');
+    
+    // Saca el modal de cualquier contenedor con animaciones o transformaciones
+    // para que se fije exactamente en el centro de la pantalla donde estás mirando
+    document.body.appendChild(modal);
+    
+    modal.showModal();
+    window.scrollTo(0, posicionScroll);
+  }
+
+  function cerrarInstrucciones() {
+    const modal = document.getElementById('cajaInstrucciones');
+    modal.close();
+    window.scrollTo(0, posicionScroll);
+  }
+
 
