@@ -611,54 +611,34 @@ main {
 
 .carrusel-fotos {
     display: flex;
-    width: 400%;
-    animation: deslizarFotos 16s infinite;
+    width: 700%; 
+    animation: deslizarFotos 28s infinite; 
 }
 
 .carrusel-fotos img {
-    width: 25%;
+    width: 14.285%; 
     height: auto;
     object-fit: cover;
     display: block;
 }
 
 @keyframes deslizarFotos {
-
-    0% {
-        transform: translateX(0);
-    }
-
-    20% {
-        transform: translateX(0);
-    }
-
-    25% {
-        transform: translateX(-25%);
-    }
-
-    45% {
-        transform: translateX(-25%);
-    }
-
-    50% {
-        transform: translateX(-50%);
-    }
-
-    70% {
-        transform: translateX(-50%);
-    }
-
-    75% {
-        transform: translateX(-75%);
-    }
-
-    95% {
-        transform: translateX(-75%);
-    }
-
-    100% {
-        transform: translateX(0);
-    }
+    /* Foto 1 */
+    0%, 11% { transform: translateX(0); }
+    /* Foto 2 */
+    14.28%, 25% { transform: translateX(-14.285%); }
+    /* Foto 3 */
+    28.57%, 39% { transform: translateX(-28.57%); }
+    /* Foto 4 */
+    42.85%, 53% { transform: translateX(-42.855%); }
+    /* Foto 5 */
+    57.14%, 67% { transform: translateX(-57.14%); }
+    /* Foto 6 */
+    71.42%, 82% { transform: translateX(-71.425%); }
+    /* Foto 7 */
+    85.71%, 96% { transform: translateX(-85.71%); }
+    /* Regreso al inicio */
+    100% { transform: translateX(0); }
 }
 
 /* CARRUSEL CARRUSEL CARRUSEL CARRUSEL CARRUSEL CARRUSEL */
